@@ -11,7 +11,6 @@ Hyunwoo Kim (Member, IEEE) received the B.S., M.S., and Ph.D. degrees in electri
 
 # Education
 • B.S. Hanyang University Feb. 2017\
-• M.S. Hanyang University Feb. 2019\
 • Ph.D. Hanyang University Feb. 2022\
 &nbsp; - Advisor : Professor Ju Lee\
 &nbsp; - Thesis : Design of Line-Start Synchronous Reluctance Motor Considering the Synchronization Capability
@@ -25,6 +24,8 @@ Hyunwoo Kim (Member, IEEE) received the B.S., M.S., and Ph.D. degrees in electri
 &nbsp; - Postdoctoral Research Assistant, Elmore Family School of Electrical and Computer Engineering
 
 # Teaching Experience
+• Purdue University, West Lafayette, USA (Sep. 09, 2026)\
+&nbsp; - Electromechanical Motion Devices, Guest Lecter (Undergraduate) \
 • Purdue University, West Lafayette, USA (Oct. 24, 2025)\
 &nbsp; - Electromechanical Motion Devices, Guest Lecter (Undergraduate) \
 • Hanyang University, Seoul, South Korea (Sep. 2023 ~ Dec. 2023)\
