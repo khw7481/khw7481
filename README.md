@@ -20,7 +20,7 @@ Hyunwoo Kim (Member, IEEE) received the B.S., M.S., and Ph.D. degrees in electri
 &nbsp; - Postdoctoral Research Associate, The Research Institute of Industrial Sciences\
 • Hanyang University, Seoul, South Korea (Apr. 2024 ~ Sep. 2024)\
 &nbsp; - Research Assistant Professor, Department of Electrical Engineering\
-• Purdue University, West Lafayette, USA (Sep. 2024 ~ Present)\
+• Purdue University, West Lafayette, USA (Sep. 2024 ~ Jan. 2027)\
 &nbsp; - Postdoctoral Research Assistant, Elmore Family School of Electrical and Computer Engineering\
 • Hanyang University, Seoul, South Korea (Mar. 2027 ~ Present)\
 &nbsp; - Assistant Professor, Department of Electrical Engineering
