@@ -22,6 +22,8 @@ Hyunwoo Kim (Member, IEEE) received the B.S., M.S., and Ph.D. degrees in electri
 &nbsp; - Research Assistant Professor, Department of Electrical Engineering\
 • Purdue University, West Lafayette, USA (Sep. 2024 ~ Present)\
 &nbsp; - Postdoctoral Research Assistant, Elmore Family School of Electrical and Computer Engineering
+• Hanyang University, Seoul, South Korea (Mar. 2027 ~ Present)\
+&nbsp; - Assistant Professor, Department of Electrical Engineering
 
 # Teaching Experience
 • Purdue University, West Lafayette, USA (Sep. 09, 2026)\
